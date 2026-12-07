@@ -1,0 +1,30 @@
+
+# Dataset - do not upload thousands of training images
+dataset/
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE / Visual Studio files
+.vs/
+*.suo
+*.user
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
