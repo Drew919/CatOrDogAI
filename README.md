@@ -1,0 +1,1 @@
+For this project I trained an AI model on a dataset on images and tested it for accuracy. After the model was sufficiently trained I built a simple webpage that lets users upload an image and the ai determines if it is a cat or dog
